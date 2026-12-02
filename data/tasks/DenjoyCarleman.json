@@ -1,0 +1,14 @@
+{
+  "slug": "DenjoyCarleman",
+  "issue": "TuriMath/denjoy-carleman-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia 'Quasi-analytic function' (Denjoy–Carleman theorem); Carleman 1926; Cohen, Amer. Math. Monthly 75 (1968); Hörmander ALPDO I, Thm 1.3.8",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Real.pow_div_factorial_le_exp", "intervalIntegral.integral_interval_sub_left", "ContDiff.differentiable_iteratedDeriv", "iteratedDerivWithin_eq_iteratedDeriv", "ENNReal.summable_toReal", "ne_top_of_tsum_ne_top"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Scope: equivalence of the first two bullets (quasi-analytic <=> sum 1/L_j = infinity). Proved via lemma modules: Reductions/Carleman/Growth/Hull/Sequence/Core/Divergence (divergence => quasi-analytic, Carleman/Bang-style argument), FlatConvolution (infinite convolution of averaging operators gives flat nonzero smooth function), FlatFunction (flat function in C^M, rescaling). Proof.lean only assembles the two directions."
+}
