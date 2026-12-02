@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+7ff53f3a1587af2c2a014a364bdb3e6954e29879af8174dfaa94c54cf96fff40  Theorems/DenjoyCarleman/A.lean
+47626c55e9e021acba18d26075f875c99289fa3fd4a9f44cb3d655e367ff31d8  Theorems/DenjoyCarleman/B.lean
+cfa5a7e65664c9e0c48e64690ed5a53f2f6e9c715b502e7057eca6b5e924ba97  Theorems/DenjoyCarleman/Equiv.lean
